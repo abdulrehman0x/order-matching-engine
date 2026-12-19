@@ -89,10 +89,9 @@ Always build with `-O2` before running the benchmark. Without it, the latency nu
 
 ## Team
 
-- Member 1
-- Member 2
-- Member 3
-- Member 4
-- Member 5
+- Abdul Rehman
+- Muhammad Kaif Amjad
+- Muhammad Aqil
+- Abdul Wahab
+- Sadaf Iftikhar
 
-Programming Fundamentals, Semester 1.
